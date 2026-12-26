@@ -214,6 +214,35 @@ def novaflex():
          "React, TypeScript, Cloudflare, Supabase", c, css, art)
 
 
+# ------------------------------------------------------------ small cards
+def small(name, title, lines, stack, css, icon):
+    text = TITLE.path(title, 236, 78, 42, PAPER, -.01)
+    for i, line in enumerate(lines):
+        text += BODY.path(line, 237, 124 + i * 35, 27, "#d9cec5")
+    text += BODY.path(stack, 237, 206, 25, GOLD)
+    body = f'''<defs><radialGradient id="glow" cx=".13" cy=".5" r=".4"><stop stop-color="{GOLD}" stop-opacity=".26"/><stop offset="1" stop-color="{GOLD}" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="{W}" height="240" rx="24"/></clipPath></defs><g clip-path="url(#frame)"><rect width="{W}" height="240" fill="{INK}"/><rect width="{W}" height="240" fill="url(#glow)"/>
+<g fill="none" stroke="{GOLD}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">{icon}</g>{text}</g>'''
+    save(name, W, 240, f"{title}: {' '.join(lines)}", css, body)
+
+
+def small_cards():
+    beat = "M34 122H74L88 92L108 160L128 74L144 122H196"
+    small("diabetes.svg", "Diabetes readmission", ["Ranks patients by their risk of", "returning to hospital in 30 days."], "scikit-learn, Streamlit",
+          ".e{stroke-dasharray:22 78;animation:e 2.4s linear infinite}@keyframes e{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}",
+          f'<path d="{beat}" opacity=".45"/><path class="e" pathLength="100" d="{beat}" stroke="#fff0d6"/>')
+    hill = "M34 104C62 172 104 192 128 146C146 112 158 84 190 78"
+    small("mountain-car.svg", "Mountain Car", ["An agent teaches itself to climb", "a hill. Team of six students."], "Q-Learning, SARSA, Python",
+          ".c{offset-path:path('%s');offset-rotate:auto;animation:c 5s ease-in-out infinite}@keyframes c{0%%{offset-distance:46%%}18%%{offset-distance:66%%}40%%{offset-distance:16%%}72%%,86%%{offset-distance:97%%}100%%{offset-distance:46%%}}" % hill,
+          f'<path d="{hill}"/><path d="M190 78V38L166 49L190 59" stroke="#fff0d6"/><circle class="c" cy="-13" r="10" fill="#fff0d6" stroke="none"/>')
+    small("autoloc.svg", "AutoLoc", ["Back end for a car rental agency:", "fleet, bookings, contracts, pricing."], "Spring Boot, JPA, MySQL",
+          ".k{transform-origin:78px 120px;animation:k 4s ease-in-out infinite}@keyframes k{0%,60%,100%{transform:rotate(0)}75%,85%{transform:rotate(-24deg)}}",
+          '<g class="k"><circle cx="78" cy="120" r="34"/><circle cx="66" cy="120" r="7" fill="#fff0d6" stroke="none"/><path d="M112 120H190V144M166 120V138"/></g>')
+    small("linux-labs.svg", "Linux services labs", ["Network administration labs, with", "every command explained in French."], "Linux, networking",
+          ".u{animation:u 1.1s steps(1) infinite}@keyframes u{50%{opacity:0}}",
+          '<rect x="34" y="62" width="160" height="116" rx="14"/><path d="M62 100L84 120L62 140"/><path class="u" d="M100 142H134" stroke="#fff0d6"/>')
+
+
 # --------------------------------------------------------------- buttons
 def button(name, label):
     w = round(BODY.width(label, 17) + 48)
@@ -228,6 +257,7 @@ if __name__ == "__main__":
     devsecops()
     jarvis()
     novaflex()
+    small_cards()
     button("btn-linkedin.svg", "LinkedIn")
     button("btn-email.svg", "Email me")
     button("btn-novaflex.svg", "Visit NOVAFLEX")

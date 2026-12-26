@@ -21,14 +21,25 @@ I study cybersecurity and cloud engineering at ESPRIT, and I build security tool
   <a href="https://novaflex.pages.dev/"><img src="assets/novaflex.svg" width="415" alt="NOVAFLEX: my startup. One tap of an NFC card opens a local shop's website. React, TypeScript, Cloudflare, Supabase." /></a>
 </p>
 
+## A year of code, devoured
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mouhamed-Rayen-Dhaouadi/Mouhamed-Rayen-Dhaouadi/output/serpent-still.svg" />
+    <img src="https://raw.githubusercontent.com/Mouhamed-Rayen-Dhaouadi/Mouhamed-Rayen-Dhaouadi/output/serpent.svg" width="100%" alt="A fire serpent eats every GitHub contribution I made in the last year, coils around the sun and starts an eclipse that brings them back" />
+  </picture>
+</p>
+
+A serpent eats every day I pushed code, swallows the sun, and the eclipse brings the year back. No template: it is drawn by [a Python script](tools/serpent.py), and GitHub Actions redraws it every night.
+
 ## More projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Diabetes readmission](https://github.com/Mouhamed-Rayen-Dhaouadi/diabetes-readmission-ml) | Helps prioritise patients by their risk of returning to hospital | scikit-learn, Streamlit |
-| [Mountain Car](https://github.com/Mouhamed-Rayen-Dhaouadi/montain_car) | An agent learns to drive up a hill, Q-Learning against SARSA (team of six) | Python, Jupyter |
-| [AutoLoc](https://github.com/Mouhamed-Rayen-Dhaouadi/AutoLoc) | Back end for a car rental agency | Spring Boot, MySQL |
-| [Linux services labs](https://github.com/Mouhamed-Rayen-Dhaouadi/sar-linux-services-labs) | Network administration labs, every command explained (in French) | Linux |
+<p align="center">
+  <a href="https://github.com/Mouhamed-Rayen-Dhaouadi/diabetes-readmission-ml"><img src="assets/diabetes.svg" width="415" alt="Diabetes readmission: ranks patients by their risk of returning to hospital in 30 days. scikit-learn, Streamlit." /></a>
+  <a href="https://github.com/Mouhamed-Rayen-Dhaouadi/montain_car"><img src="assets/mountain-car.svg" width="415" alt="Mountain Car: an agent teaches itself to climb a hill, by a team of six students. Q-Learning, SARSA, Python." /></a>
+  <a href="https://github.com/Mouhamed-Rayen-Dhaouadi/AutoLoc"><img src="assets/autoloc.svg" width="415" alt="AutoLoc: back end for a car rental agency. Spring Boot, JPA, MySQL." /></a>
+  <a href="https://github.com/Mouhamed-Rayen-Dhaouadi/sar-linux-services-labs"><img src="assets/linux-labs.svg" width="415" alt="Linux services labs: network administration labs, every command explained in French." /></a>
+</p>
 
 ## Toolbox
 
@@ -41,10 +52,3 @@ I study cybersecurity and cloud engineering at ESPRIT, and I build security tool
 | **Data and AI** | scikit-learn, Whisper, Ollama, Gemini API |
 
 **Learning now:** TryHackMe Pre Security, then Azure deployment with Terraform.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mouhamed-Rayen-Dhaouadi/Mouhamed-Rayen-Dhaouadi/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Mouhamed-Rayen-Dhaouadi/Mouhamed-Rayen-Dhaouadi/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contributions" />
-  </picture>
-</p>
